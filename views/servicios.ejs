@@ -1,0 +1,18 @@
+<%- include('partials/header') %>
+<div class="container my-5">
+    <h2 class="text-center mb-5 fw-bold">Nuestras Soluciones</h2>
+    <div class="row g-4">
+        <% listaServicios.forEach(servicio => { %>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 card-hover bg-light">
+                    <div class="card-body text-center p-4">
+                        <i class="bi <%= servicio.icono %> display-4 text-primary mb-3"></i>
+                        <h5 class="card-title fw-bold"><%= servicio.nombre %></h5>
+                        <p class="card-text text-muted"><%= servicio.desc %></p>
+                    </div>
+                </div>
+            </div>
+        <% }) %>
+    </div>
+</div>
+<%- include('partials/footer') %>
